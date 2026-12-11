@@ -2,263 +2,482 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0c11">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#060609" id="metaTheme">
 <title>مملكة إيريبوس | 王国エレボス</title>
 <meta name="description" content="مملكة إيريبوس — مجتمع أنمي ياباني هادئ بنقابات مستقلة، خصوصية تامة وبيئة راقية لعشاق الأنمي.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="مملكة إيريبوس">
 <meta property="og:title" content="مملكة إيريبوس | 王国エレボス">
 <meta property="og:description" content="مملكة هادئة تجمع عشاق الأنمي الياباني في نقابات مستقلة ومحمية.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="مملكة إيريبوس | 王国エレボス">
-<meta name="twitter:description" content="مملكة هادئة تجمع عشاق الأنمي الياباني في نقابات مستقلة ومحمية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Aref+Ruqaa:wght@400;700&family=Shippori+Mincho+B1:wght@400;500;700;800&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&family=Shippori+Mincho+B1:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{
-  --bg-main:#090b10;
-  --card-bg:rgba(18,21,29,.9);
-  --header-bg:rgba(9,11,16,.88);
-  --accent-muted:#b86e78;
-  --accent-soft:#a8a0c8;
-  --accent-gold:#d1b574;
-  --accent-gold-soft:#eee0b9;
-  --accent-success:#71bf9a;
-  --accent-whatsapp:#25d366;
-  --text-title:#f4f0e7;
-  --text-body:#b5b5bd;
-  --border-color:rgba(233,222,194,.13);
-  --badge-boys:#647d9c;
-  --badge-girls:#a87988;
-  --badge-mixed:#c7a95f;
+  color-scheme:dark;
+  --bg:#060609;
+  --bone:#f4efe6;
+  --muted:#b3aab6;
+  --subtle:#7a7180;
+  --crimson:#ff3b57;
+  --crimson-deep:#a01b34;
+  --violet:#a17dff;
+  --green:#71bf9a;
+  --border:rgba(255,59,87,.16);
+  --border-soft:rgba(255,255,255,.08);
+  --cardA:rgba(24,22,31,.9);
+  --cardB:rgba(12,11,17,.93);
+  --soft-crimson:rgba(255,59,87,.1);
+  --soft-violet:rgba(161,125,255,.1);
+  --soft-green:rgba(113,191,154,.1);
+  --wa:#25d366;
+  --body-size:16px;
 }
-*{box-sizing:border-box;margin:0;padding:0;font-family:"Tajawal",system-ui,sans-serif}
-html{scroll-behavior:smooth}
-body{background-color:var(--bg-main);color:var(--text-body);line-height:1.7;min-height:100vh}
+body.light{
+  color-scheme:light;
+  --bg:#f3efe8;
+  --bone:#241d27;
+  --muted:#575060;
+  --subtle:#877e8b;
+  --crimson:#c22444;
+  --crimson-deep:#8f1834;
+  --violet:#6f4fd0;
+  --green:#2f7b58;
+  --border:rgba(160,27,52,.24);
+  --border-soft:rgba(35,28,38,.11);
+  --cardA:rgba(255,255,255,.94);
+  --cardB:rgba(250,247,241,.93);
+  --soft-crimson:rgba(194,36,68,.08);
+  --soft-violet:rgba(111,79,208,.1);
+  --soft-green:rgba(47,123,88,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{
+  background:var(--bg);color:var(--muted);
+  font:400 var(--body-size)/1.8 "Tajawal",system-ui,sans-serif;
+  min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  transition:background .35s,color .35s;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 42% at 82% -6%,rgba(255,59,87,.11),transparent 60%),
+    radial-gradient(ellipse 46% 38% at 3% 42%,rgba(161,125,255,.08),transparent 60%),
+    radial-gradient(ellipse 50% 30% at 50% 108%,rgba(255,59,87,.05),transparent 65%);
+}
+body.light::before{opacity:.55}
 body.modal-open{overflow:hidden}
-:focus-visible{outline:2px solid var(--accent-gold);outline-offset:3px;border-radius:6px}
-header{background:var(--header-bg);border-bottom:1px solid var(--border-color);position:sticky;top:0;z-index:900}
-.nav-container{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.5rem;flex-wrap:wrap}
-.logo{font-size:1.4rem;font-weight:700;color:var(--text-title);text-decoration:none;display:flex;align-items:center;gap:10px}
-.logo i{color:var(--accent-gold)}
-.logo span{color:var(--accent-gold);font-weight:700}
-.logo-jp{font-family:"Shippori Mincho B1",serif;font-size:.85rem;color:var(--accent-gold-soft);opacity:.6;letter-spacing:.1em;border-right:1px solid var(--border-color);padding-right:10px;margin-right:4px}
-.logo-sub{font-size:.85rem;color:var(--text-body)}
-nav{background:#14141b;border-bottom:1px solid var(--border-color);position:sticky;top:64px;z-index:899}
-.nav-links{max-width:1200px;margin:0 auto;display:flex;gap:24px;list-style:none;padding:.75rem 1.5rem;overflow-x:auto}
-.nav-links a{color:var(--text-body);text-decoration:none;font-weight:500;font-size:.92rem;white-space:nowrap;transition:color .2s}
-.nav-links a:hover,.nav-links a.active{color:var(--accent-gold)}
+::selection{background:var(--crimson);color:#fff}
+::-webkit-scrollbar{width:9px}
+::-webkit-scrollbar-track{background:#0a0910}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--crimson),var(--violet));border-radius:8px}
+a{color:var(--crimson)}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;border-radius:4px}
+.container{max-width:1180px;margin:0 auto;padding:0 max(20px,4vw);position:relative;z-index:2}
 
-.royal-hero{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:5rem 1.5rem 4rem;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#1a1526 0%,#0a0a0f 55%),radial-gradient(ellipse at 50% 100%,rgba(209,181,116,.08),transparent 60%);border-bottom:1px solid var(--border-color)}
-.royal-hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(209,181,116,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(209,181,116,.025) 1px,transparent 1px);background-size:50px 50px;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at center,black 20%,transparent 70%);mask-image:radial-gradient(ellipse at center,black 20%,transparent 70%)}
-.hero-glow{position:absolute;top:-15%;left:50%;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(circle,rgba(209,181,116,.14) 0%,transparent 55%);pointer-events:none;animation:glowPulse 7s ease-in-out infinite}
-@keyframes glowPulse{0%,100%{opacity:.7;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.08)}}
-.hero-vertical{position:absolute;top:50%;writing-mode:vertical-rl;font-family:"Shippori Mincho B1",serif;font-size:1.4rem;letter-spacing:.9em;color:rgba(209,181,116,.18);pointer-events:none;user-select:none}
-.hero-vertical-left{right:4%;transform:translateY(-50%)}
-.hero-vertical-right{left:4%;transform:translateY(-50%) rotate(180deg)}
+/* ---------- skip ---------- */
+.skip{position:fixed;top:-70px;right:16px;z-index:1200;padding:10px 18px;background:var(--crimson);color:#fff;text-decoration:none;border-radius:0 0 10px 10px;font-weight:700;transition:top .25s}
+.skip:focus{top:0}
+
+/* ---------- preloader ---------- */
+#loader{position:fixed;inset:0;z-index:9999;background:#050508;display:grid;place-items:center;transition:opacity .7s ease,visibility .7s ease}
+#loader.done{opacity:0;visibility:hidden;pointer-events:none}
+.loader-core{text-align:center}
+.loader-rings{position:relative;width:112px;height:112px;margin:0 auto 24px}
+.loader-rings i{position:absolute;border-radius:50%;border:1px solid transparent}
+.loader-rings i:nth-child(1){inset:0;border-top-color:#ff3b57;border-right-color:rgba(255,59,87,.25);animation:rot 1.3s linear infinite}
+.loader-rings i:nth-child(2){inset:15px;border-bottom-color:#a17dff;border-left-color:rgba(161,125,255,.25);animation:rot 2s linear infinite reverse}
+.loader-rings i:nth-child(3){inset:30px;border-top-color:rgba(244,239,230,.75);animation:rot 2.7s linear infinite}
+.loader-rings b{position:absolute;inset:0;display:grid;place-items:center;font:800 24px "Shippori Mincho B1",serif;color:#f4efe6}
+.loader-word{font:700 14px "Cinzel",serif;letter-spacing:.6em;color:#f4efe6;padding-left:.6em;margin-bottom:8px}
+.loader-sub{font:400 12px "Tajawal";letter-spacing:.18em;color:#776e7d}
+.loader-bar{direction:ltr;position:relative;width:190px;height:1px;margin:20px auto 0;background:rgba(255,59,87,.16);overflow:hidden}
+.loader-bar i{position:absolute;top:0;left:0;width:38%;height:100%;background:linear-gradient(90deg,transparent,#ff3b57,transparent);animation:bar 1.15s ease-in-out infinite}
+@keyframes bar{from{transform:translateX(-260%)}to{transform:translateX(460%)}}
+@keyframes rot{to{transform:rotate(360deg)}}
+
+/* ---------- cursor ---------- */
+#cDot,#cRing{position:fixed;top:0;left:0;pointer-events:none;z-index:10000;border-radius:50%;transform:translate(-50%,-50%)}
+#cDot{width:7px;height:7px;background:var(--crimson);box-shadow:0 0 14px rgba(255,59,87,.85)}
+#cRing{width:38px;height:38px;border:1.5px solid rgba(255,59,87,.55);transition:width .25s,height .25s,border-color .25s,background .25s}
+body.cur-hover #cRing{width:62px;height:62px;border-color:var(--crimson);background:rgba(255,59,87,.06)}
+@media (hover:hover) and (pointer:fine){body{cursor:none}a,button,input,.guild-card,.feature-card,.faq-question,.btn-primary,.btn-secondary{cursor:none}}
+@media (hover:none),(max-width:900px){#cDot,#cRing{display:none}}
+
+/* ---------- background ---------- */
+#space{position:fixed;inset:0;z-index:0;pointer-events:none}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="140" height="140" filter="url(%23n)" opacity="0.55"/></svg>')}
+.progress{position:fixed;top:0;right:0;z-index:600;height:2px;width:0;background:linear-gradient(90deg,var(--crimson),var(--violet));box-shadow:0 0 14px var(--crimson)}
+
+/* ---------- topbar ---------- */
+.topbar{position:fixed;top:0;right:0;left:0;z-index:500;background:rgba(6,6,10,.72);border-bottom:1px solid var(--border-soft);backdrop-filter:blur(16px)}
+body.light .topbar{background:rgba(243,239,232,.8)}
+.top-inner{max-width:1280px;margin:auto;min-height:66px;padding:9px 22px;display:flex;align-items:center;gap:12px}
+.logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:40px;height:40px;display:grid;place-items:center;border:1.5px solid rgba(255,59,87,.55);border-radius:11px 3px 11px 3px;color:#ff7d92;font:700 19px "Shippori Mincho B1",serif;background:linear-gradient(145deg,rgba(255,59,87,.16),rgba(161,125,255,.07));box-shadow:0 0 22px rgba(255,59,87,.16)}
+.logo-txt{display:flex;flex-direction:column;line-height:1.3}
+.logo-name{font:800 16px "Aref Ruqaa",serif;color:var(--bone)}
+.logo-jp{font:500 9px "Shippori Mincho B1";letter-spacing:.42em;color:var(--subtle)}
+.top-links{display:flex;gap:4px;margin:0 auto}
+.top-links a{padding:7px 13px;border-radius:9px 3px 9px 3px;color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:500;transition:.2s}
+.top-links a:hover,.top-links a.active{color:var(--crimson);background:var(--soft-crimson)}
+.actions{display:flex;align-items:center;gap:7px}
+.icon-btn{min-width:38px;height:38px;padding:0 9px;display:inline-grid;place-items:center;border:1px solid var(--border-soft);border-radius:9px 3px 9px 3px;background:transparent;color:var(--bone);cursor:pointer;transition:.22s;font-size:15px}
+.icon-btn:hover{color:var(--crimson);border-color:var(--border);background:var(--soft-crimson)}
+.font-control{display:flex;border:1px solid var(--border-soft);border-radius:9px 3px 9px 3px;overflow:hidden}
+.font-control button{height:36px;min-width:35px;border:0;background:transparent;color:var(--bone);cursor:pointer;font-size:12px;font-weight:700;transition:.2s}
+.font-control button:hover{color:var(--crimson);background:var(--soft-crimson)}
+.font-control .label{padding:0 9px;color:var(--subtle);cursor:default;font-weight:500}
+.font-control .label:hover{background:transparent;color:var(--subtle)}
+.menu-btn{display:none}
+@media (max-width:900px){.menu-btn{display:inline-grid}.top-links{display:none}.logo-jp{display:none}}
+@media (max-width:640px){.font-control .label{display:none}.top-inner{padding:8px 12px}}
+
+/* ---------- mobile menu ---------- */
+#menuOverlay{position:fixed;inset:0;z-index:800;background:rgba(5,5,9,.97);backdrop-filter:blur(14px);display:flex;flex-direction:column;justify-content:center;padding:46px 34px;opacity:0;visibility:hidden;transition:.35s}
+#menuOverlay.open{opacity:1;visibility:visible}
+#menuClose{position:absolute;top:16px;left:16px}
+.mlink{display:flex;align-items:baseline;gap:15px;color:var(--bone);text-decoration:none;font:700 25px "Aref Ruqaa",serif;padding:13px 0;border-bottom:1px solid var(--border-soft);opacity:0;transform:translateY(16px);transition:.45s}
+#menuOverlay.open .mlink{opacity:1;transform:none}
+.mlink .mk{font:500 13px "Shippori Mincho B1";color:var(--crimson)}
+.mlink .mi{margin-right:auto;color:var(--subtle);font-size:17px}
+
+/* ---------- hero ---------- */
+.royal-hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:150px 22px 110px;overflow:hidden;z-index:2}
+.hero-glow{position:absolute;width:min(680px,92vw);height:440px;top:-130px;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(255,59,87,.15),transparent 66%);pointer-events:none;animation:glowPulse 7s ease-in-out infinite}
+.hero-glow.g2{top:auto;bottom:-200px;background:radial-gradient(ellipse,rgba(161,125,255,.11),transparent 66%)}
+@keyframes glowPulse{0%,100%{opacity:.75;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.08)}}
+.hero-vertical{position:absolute;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-family:"Shippori Mincho B1",serif;font-size:1.3rem;letter-spacing:.85em;color:rgba(255,59,87,.16);pointer-events:none;user-select:none}
+.hero-vertical.left{right:4%}
+.hero-vertical.right{left:4%;transform:translateY(-50%) rotate(180deg)}
 .petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.petal{position:absolute;top:-20px;width:11px;height:11px;background:radial-gradient(circle at 30% 30%,#ffc0cb,#a87988);border-radius:50% 0 50% 50%;opacity:0;animation:petalFall linear infinite;filter:blur(.3px)}
-@keyframes petalFall{0%{transform:translateY(-20px) translateX(0) rotate(0deg);opacity:0}10%{opacity:.55}90%{opacity:.55}100%{transform:translateY(95vh) translateX(60px) rotate(720deg);opacity:0}}
-.hero-content{position:relative;z-index:3;max-width:820px}
-.crest{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#2a2a35,#14141b);border:2px solid var(--accent-gold);display:flex;align-items:center;justify-content:center;margin:0 auto 1.8rem;position:relative;box-shadow:0 0 40px rgba(209,181,116,.35),inset 0 0 20px rgba(209,181,116,.1);animation:crestFloat 4s ease-in-out infinite}
-@keyframes crestFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.crest::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px solid rgba(209,181,116,.3);animation:crestSpin 25s linear infinite}
-.crest::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px dashed rgba(209,181,116,.15);animation:crestSpin 35s linear infinite reverse}
-@keyframes crestSpin{to{transform:rotate(360deg)}}
-.crest-char{font-family:"Shippori Mincho B1",serif;font-size:2.8rem;font-weight:700;color:var(--accent-gold);text-shadow:0 0 25px rgba(209,181,116,.7)}
-.hero-jp{font-family:"Shippori Mincho B1",serif;font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:700;color:var(--accent-gold);letter-spacing:.2em;margin-bottom:.8rem;text-shadow:0 0 50px rgba(209,181,116,.45);animation:fadeInUp 1s ease .1s both}
-.hero-ar{font-family:"Aref Ruqaa",serif;font-size:clamp(3rem,8vw,6rem);font-weight:700;line-height:1.15;margin-bottom:.4rem;background:linear-gradient(180deg,#fff 0%,#eee0b9 55%,#d1b574 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 35px rgba(209,181,116,.35));animation:fadeInUp 1s ease .25s both}
-.hero-divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:1rem auto 1.4rem;max-width:320px;color:var(--accent-gold);animation:fadeInUp 1s ease .35s both}
-.hero-divider::before,.hero-divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--accent-gold),transparent)}
-.hero-divider span{font-size:.75rem;letter-spacing:.5em}
-.hero-sub{font-size:clamp(.85rem,1.6vw,1rem);color:var(--accent-gold-soft);letter-spacing:.15em;margin-bottom:1.6rem;opacity:.75;animation:fadeInUp 1s ease .45s both}
-.hero-desc{font-size:1.02rem;color:var(--text-body);max-width:620px;margin:0 auto 2.2rem;line-height:1.9;animation:fadeInUp 1s ease .55s both}
-.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;animation:fadeInUp 1s ease .65s both}
-.btn-primary{display:inline-flex;align-items:center;gap:8px;padding:.85rem 2rem;background:linear-gradient(135deg,var(--accent-gold),#a88743);color:#0a0a0f;text-decoration:none;border-radius:8px;font-weight:700;font-size:.95rem;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 20px rgba(209,181,116,.25)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(209,181,116,.4)}
-.btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:.85rem 2rem;background:transparent;color:var(--text-title);text-decoration:none;border-radius:8px;font-weight:700;font-size:.95rem;border:1px solid rgba(209,181,116,.35);cursor:pointer;transition:background .2s,border-color .2s}
-.btn-secondary:hover{background:rgba(209,181,116,.08);border-color:var(--accent-gold)}
-@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.petal{position:absolute;top:-24px;width:11px;height:11px;background:radial-gradient(circle at 30% 30%,#ffa9b6,#e04a60 60%,#a17dff);border-radius:50% 0 50% 50%;opacity:0;animation:petalFall linear infinite;filter:blur(.4px)}
+@keyframes petalFall{0%{transform:translateY(-24px) translateX(0) rotate(0deg);opacity:0}10%{opacity:.55}90%{opacity:.55}100%{transform:translateY(98vh) translateX(70px) rotate(720deg);opacity:0}}
+.hero-content{position:relative;z-index:3;max-width:840px}
+.crest{width:98px;height:98px;margin:0 auto 1.7rem;border:2px solid var(--crimson);border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 30% 30%,#241521,#0d0b12);box-shadow:0 0 44px rgba(255,59,87,.3),inset 0 0 22px rgba(255,59,87,.12);animation:crestFloat 4s ease-in-out infinite}
+@keyframes crestFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.crest::before{content:"";position:absolute;inset:-11px;border-radius:50%;border:1px solid rgba(255,59,87,.32);animation:rot 24s linear infinite}
+.crest::after{content:"";position:absolute;inset:-11px;border-radius:50%;border:1px dashed rgba(161,125,255,.22);animation:rot 36s linear infinite reverse}
+.crest-char{font:700 2.7rem "Shippori Mincho B1",serif;color:#ff8296;text-shadow:0 0 26px rgba(255,59,87,.7)}
+.hero-jp{font:700 clamp(1.7rem,4.4vw,2.7rem) "Shippori Mincho B1",serif;color:#ff7d92;letter-spacing:.22em;margin-bottom:.5rem;text-shadow:0 0 46px rgba(255,59,87,.45)}
+.hero-ar{font:700 clamp(2.9rem,8vw,5.8rem)/1.2 "Aref Ruqaa",serif;margin-bottom:.3rem;background:linear-gradient(180deg,#fff 2%,#ffc2cd 44%,#ff3b57 85%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 34px rgba(255,59,87,.3))}
+body.light .hero-ar{background-image:linear-gradient(180deg,#3a2530,#c22444 80%)}
+.hero-divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:1rem auto 1.2rem;max-width:330px;color:var(--crimson)}
+.hero-divider::before,.hero-divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--crimson),transparent)}
+.hero-divider span{font-size:.72rem;letter-spacing:.5em}
+.hero-sub{font:600 clamp(.72rem,1.5vw,.85rem) "Cinzel",serif;color:#ff9fae;letter-spacing:.32em;margin-bottom:1.4rem;opacity:.85}
+.hero-desc{font-size:1.02rem;color:var(--muted);max-width:640px;margin:0 auto 2.1rem;line-height:1.95}
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;padding:.85rem 2.1rem;background:linear-gradient(135deg,#ff5c74,#a01b34);color:#fff;text-decoration:none;border-radius:5px 15px 5px 15px;font-weight:800;font-size:.95rem;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 24px rgba(255,59,87,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(255,59,87,.45)}
+.btn-secondary{display:inline-flex;align-items:center;gap:9px;padding:.85rem 2.1rem;background:transparent;color:var(--bone);text-decoration:none;border-radius:5px 15px 5px 15px;font-weight:700;font-size:.95rem;border:1px solid rgba(255,59,87,.38);cursor:pointer;transition:.2s}
+.btn-secondary:hover{background:var(--soft-crimson);border-color:var(--crimson)}
+.anim{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+body.loaded .anim{opacity:1;transform:none}
+.d1{transition-delay:.15s}.d2{transition-delay:.3s}.d3{transition-delay:.45s}.d4{transition-delay:.6s}.d5{transition-delay:.75s}.d6{transition-delay:.9s}
 
-.container{max-width:1200px;margin:0 auto;padding:0 1.5rem}
-.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 1.5rem;margin:3rem 0;background:linear-gradient(135deg,rgba(209,181,116,.08),rgba(168,160,200,.06));border:1px solid rgba(209,181,116,.15);border-radius:16px;position:relative;overflow:hidden}
-.stats-bar::before{content:"王国";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:"Shippori Mincho B1",serif;font-size:8rem;color:rgba(209,181,116,.04);pointer-events:none;letter-spacing:.2em}
+/* ---------- marquee ---------- */
+.marquee{position:relative;z-index:2;border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);padding:13px 0;overflow:hidden;background:rgba(255,59,87,.03)}
+.mq-track{display:inline-flex;white-space:nowrap;direction:ltr;animation:mq 30s linear infinite}
+.mq-track span{font:600 12.5px "Cinzel",serif;letter-spacing:.32em;color:var(--subtle);padding:0 28px;display:inline-flex;align-items:center;gap:28px}
+.mq-track span::after{content:"";width:7px;height:7px;background:var(--crimson);transform:rotate(45deg);opacity:.75}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- stats ---------- */
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.1rem 1.7rem;margin:3.2rem 0;background:linear-gradient(135deg,var(--soft-crimson),var(--soft-violet));border:1px solid var(--border);border-radius:6px 22px 6px 22px;position:relative;overflow:hidden;backdrop-filter:blur(8px)}
+.stats-bar::before{content:"王国";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:800 8rem "Shippori Mincho B1",serif;color:rgba(255,59,87,.05);pointer-events:none;letter-spacing:.2em}
 .stat{text-align:center;position:relative;z-index:1}
-.stat-number{font-family:"Reem Kufi",sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;color:var(--accent-gold);line-height:1;margin-bottom:.4rem}
-.stat-label{font-size:.82rem;color:var(--text-body)}
+.stat-number{font:800 clamp(1.7rem,4vw,2.5rem) "Cinzel",serif;color:var(--bone);line-height:1.15;margin-bottom:.35rem}
+.stat-label{font-size:.82rem;color:var(--subtle)}
 
-.section-title{font-size:1.35rem;font-weight:700;color:var(--text-title);margin-bottom:1.5rem;display:flex;align-items:center;gap:12px;padding-top:1rem;scroll-margin-top:130px}
-.section-title i{color:var(--accent-gold);font-size:1.1rem}
+/* ---------- sections common ---------- */
+section.block{margin:5.2rem 0;position:relative}
+.sec-head{position:relative;margin-bottom:2rem}
+.sec-ghost{position:absolute;top:-44px;right:-4px;font:900 7rem/1 "Cinzel",serif;color:transparent;-webkit-text-stroke:1px rgba(255,59,87,.13);pointer-events:none;user-select:none}
+.sec-eyebrow{font:600 10px "Cinzel",serif;letter-spacing:.42em;color:#ff7d92}
+.sec-head h2{font:700 clamp(1.5rem,3.2vw,2.1rem)/1.55 "Aref Ruqaa",serif;color:var(--bone);margin:9px 0 5px;display:flex;align-items:center;gap:12px}
+.sec-head h2 i{color:var(--crimson);font-size:1.05rem}
+.sec-lead{margin:0;color:var(--subtle);font-size:.94rem;max-width:640px}
+[data-reveal]{opacity:0;transform:translateY(30px);transition:opacity .85s ease var(--d,0s),transform .85s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+[data-reveal].in{opacity:1;transform:none}
 
-.membership-banner{display:none;align-items:center;gap:14px;padding:1rem 1.4rem;border-radius:12px;background:linear-gradient(135deg,rgba(113,191,154,.12),rgba(113,191,154,.03));border:1px solid rgba(113,191,154,.35);margin-bottom:2rem;font-size:.95rem;color:var(--text-title)}
+/* ---------- membership banner ---------- */
+.membership-banner{display:none;align-items:center;gap:14px;padding:1rem 1.4rem;border-radius:5px 16px 5px 16px;background:linear-gradient(135deg,var(--soft-green),transparent);border:1px solid rgba(113,191,154,.4);margin-bottom:2rem;font-size:.95rem;color:var(--bone)}
 .membership-banner.is-visible{display:flex}
-.membership-banner i{color:var(--accent-success);font-size:1.3rem}
-.membership-banner strong{color:var(--accent-success)}
-.membership-banner button{margin-right:auto;background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--text-body);padding:.4rem .9rem;border-radius:6px;cursor:pointer;font-family:inherit;font-size:.82rem;transition:all .2s}
-.membership-banner button:hover{background:rgba(255,255,255,.06);color:var(--text-title)}
+.membership-banner>i{color:var(--green);font-size:1.3rem}
+.membership-banner strong{color:var(--green)}
+.membership-banner button{margin-right:auto;background:transparent;border:1px solid var(--border-soft);color:var(--muted);padding:.45rem 1rem;border-radius:6px 2px 6px 2px;cursor:pointer;font-size:.82rem;transition:.2s}
+.membership-banner button:hover{background:var(--soft-crimson);color:var(--crimson);border-color:var(--border)}
 
+/* ---------- filters + guild cards ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:1.8rem}
-.filter-btn{padding:8px 20px;border-radius:999px;background:var(--card-bg);border:1px solid var(--border-color);color:var(--text-body);font-size:.88rem;font-weight:500;font-family:inherit;cursor:pointer;transition:all .2s}
-.filter-btn:hover{color:var(--text-title)}
-.filter-btn.is-active{background:var(--accent-gold);border-color:transparent;color:#0a0a0f;font-weight:700}
-
-.guilds-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.8rem;margin-bottom:3.5rem}
-.guild-card{background:var(--card-bg);border-radius:12px;overflow:hidden;border:1px solid var(--border-color);cursor:pointer;display:flex;flex-direction:column;position:relative;transition:transform .25s,border-color .25s}
-.guild-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.2)}
-.guild-card.is-member{border-color:var(--accent-success);box-shadow:0 0 0 1px var(--accent-success) inset}
+.filter-btn{padding:8px 22px;border-radius:4px 14px 4px 14px;background:var(--cardA);border:1px solid var(--border-soft);color:var(--muted);font-size:.88rem;font-weight:600;cursor:pointer;transition:.22s}
+.filter-btn:hover{color:var(--bone);border-color:var(--border)}
+.filter-btn.is-active{background:linear-gradient(135deg,#ff5c74,#a01b34);border-color:transparent;color:#fff;font-weight:800;box-shadow:0 5px 18px rgba(255,59,87,.3)}
+.guilds-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.6rem;margin-bottom:3.5rem}
+.guild-card{background:linear-gradient(150deg,var(--cardA),var(--cardB));border-radius:5px 16px 5px 16px;overflow:hidden;border:1px solid var(--border-soft);cursor:pointer;display:flex;flex-direction:column;position:relative;transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s;backdrop-filter:blur(9px);will-change:transform}
+.guild-card::before{content:"";position:absolute;top:-1px;right:-1px;border-style:solid;border-width:0 22px 22px 0;border-color:transparent var(--bg) transparent transparent;z-index:3}
+.guild-card:hover{border-color:rgba(255,59,87,.45);box-shadow:0 18px 46px rgba(140,25,55,.18)}
+.guild-card.is-member{border-color:rgba(113,191,154,.55);box-shadow:0 0 0 1px rgba(113,191,154,.35) inset}
 .guild-card.is-hidden{display:none}
-.guild-img{height:150px;background-color:#1a1a22;background-size:cover;background-position:center;position:relative}
-.badge-tag{position:absolute;top:12px;right:12px;padding:3px 10px;border-radius:20px;font-size:.75rem;font-weight:500;color:#fff;z-index:1}
-.badge-boys{background:var(--badge-boys)}
-.badge-girls{background:var(--badge-girls)}
-.badge-mixed{background:var(--badge-mixed);color:#111}
-.badge-member{position:absolute;top:12px;left:12px;padding:3px 10px;border-radius:20px;font-size:.72rem;font-weight:700;color:#fff;background:var(--accent-success);display:flex;align-items:center;gap:4px;z-index:1}
+.guild-img{height:155px;background-color:#15121a;background-size:cover;background-position:center;position:relative}
+.guild-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,9,14,.85));pointer-events:none}
+.badge-tag{position:absolute;top:12px;right:12px;padding:3px 12px;border-radius:3px 11px 3px 11px;font-size:.75rem;font-weight:700;color:#fff;z-index:2}
+.badge-boys{background:#4a6a94}
+.badge-girls{background:#a8547a}
+.badge-mixed{background:#c9a04a;color:#151009}
+.badge-member{position:absolute;top:12px;left:12px;padding:3px 11px;border-radius:3px 11px 3px 11px;font-size:.72rem;font-weight:800;color:#fff;background:var(--green);display:flex;align-items:center;gap:5px;z-index:2}
 .guild-content{padding:1.2rem;display:flex;flex-direction:column;flex:1}
-.guild-content h3{font-size:1.1rem;color:var(--text-title);margin-bottom:.5rem;font-weight:700}
-.guild-meta{display:flex;align-items:center;gap:5px;font-size:.78rem;color:var(--accent-gold-soft);margin-bottom:.7rem;opacity:.85}
-.guild-meta i{font-size:.72rem;color:var(--accent-gold)}
-.guild-content p{font-size:.9rem;margin-bottom:1.2rem;flex:1;line-height:1.65}
-.btn-details{display:block;width:100%;padding:.55rem;background:#252530;color:var(--text-title);border:1px solid var(--border-color);border-radius:6px;font-size:.85rem;font-family:inherit;text-align:center;cursor:pointer;transition:background .2s}
-.guild-card:hover .btn-details{background:#2e2e3d}
-.guild-card.is-member .btn-details{background:rgba(113,191,154,.12);border-color:rgba(113,191,154,.4);color:var(--accent-success)}
+.guild-content h3{font-size:1.12rem;color:var(--bone);margin-bottom:.5rem;font-weight:800}
+.guild-meta{display:flex;align-items:center;gap:7px;font-size:.78rem;color:var(--subtle);margin-bottom:.7rem}
+.guild-meta i{font-size:.72rem;color:var(--crimson)}
+.guild-content p{font-size:.9rem;margin-bottom:1.2rem;flex:1;line-height:1.7}
+.btn-details{display:block;width:100%;padding:.6rem;background:rgba(255,59,87,.08);color:var(--bone);border:1px solid var(--border-soft);border-radius:4px 11px 4px 11px;font-size:.85rem;font-weight:700;text-align:center;cursor:pointer;transition:.2s}
+.guild-card:hover .btn-details{background:var(--soft-crimson);border-color:rgba(255,59,87,.4);color:#ff8ea0}
+.guild-card.is-member .btn-details{background:var(--soft-green);border-color:rgba(113,191,154,.45);color:var(--green)}
 
+/* ---------- features ---------- */
 .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-bottom:3.5rem}
-.feature-card{background:var(--card-bg);border:1px solid var(--border-color);border-radius:14px;padding:1.8rem 1.3rem;text-align:center;transition:transform .3s,border-color .3s,box-shadow .3s}
-.feature-card:hover{transform:translateY(-4px);border-color:rgba(209,181,116,.35);box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.feature-icon{width:56px;height:56px;border-radius:50%;background:rgba(209,181,116,.08);border:1px solid rgba(209,181,116,.3);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;color:var(--accent-gold);font-size:1.3rem}
-.feature-card h3{color:var(--text-title);font-size:1.05rem;margin-bottom:.5rem;font-weight:700}
-.feature-card p{font-size:.88rem;line-height:1.7}
+.feature-card{background:linear-gradient(150deg,var(--cardA),var(--cardB));border:1px solid var(--border-soft);border-radius:5px 17px 5px 17px;padding:1.9rem 1.3rem;text-align:center;transition:transform .3s,border-color .3s,box-shadow .3s;backdrop-filter:blur(9px)}
+.feature-card:hover{transform:translateY(-5px);border-color:rgba(255,59,87,.42);box-shadow:0 16px 38px rgba(130,22,52,.16)}
+.feature-icon{width:56px;height:56px;margin:0 auto 1.1rem;display:grid;place-items:center;transform:rotate(45deg);border:1px solid rgba(255,59,87,.4);border-radius:10px 3px 10px 3px;background:var(--soft-crimson)}
+.feature-icon i{transform:rotate(-45deg);color:#ff7d92;font-size:1.25rem}
+.feature-card h3{color:var(--bone);font-size:1.05rem;margin-bottom:.5rem;font-weight:800}
+.feature-card p{font-size:.88rem;line-height:1.75;color:var(--subtle)}
 
+/* ---------- legend (video) ---------- */
+.legend-wrap{display:grid;grid-template-columns:300px 1fr;gap:2rem;align-items:center}
+.founder-portrait{position:relative;padding:10px;border:1px solid rgba(255,59,87,.35);border-radius:6px 20px 6px 20px;background:linear-gradient(160deg,var(--soft-crimson),transparent)}
+.founder-portrait::before{content:"王";position:absolute;top:-24px;right:14px;font:800 44px "Shippori Mincho B1",serif;color:rgba(255,59,87,.2);z-index:2}
+.founder-portrait img{display:block;width:100%;border-radius:4px 14px 4px 14px;filter:saturate(.92) contrast(1.04)}
+.founder-portrait figcaption{text-align:center;padding:.8rem .4rem .3rem;font:700 .95rem "Aref Ruqaa",serif;color:var(--bone)}
+.founder-portrait figcaption small{display:block;font:600 9px "Cinzel",serif;letter-spacing:.34em;color:#ff7d92;margin-top:4px}
+.legend-text .quote-line{font:700 clamp(1.35rem,3.2vw,2rem)/2 "Aref Ruqaa",serif;color:var(--bone)}
+.legend-text .quote-line em{font-style:normal;color:var(--crimson)}
+.legend-text .legend-sub{margin:1rem 0 1.6rem;color:var(--subtle);font-size:.95rem;line-height:2;max-width:560px}
+.video-frame{position:relative;padding:2px;border-radius:14px 4px 14px 4px;background:conic-gradient(from var(--ang),rgba(255,59,87,.8),rgba(161,125,255,.8) 30%,rgba(255,59,87,.05) 55%,rgba(255,59,87,.8));animation:spinang 8s linear infinite;max-width:640px}
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes spinang{to{--ang:360deg}}
+.video-inner{border-radius:12px 3px 12px 3px;overflow:hidden;background:#000}
+.video-inner video{display:block;width:100%;max-height:420px;object-fit:cover}
+.video-note{margin-top:.9rem;font-size:.8rem;color:var(--subtle);display:flex;align-items:center;gap:8px}
+.video-note i{color:var(--crimson)}
+
+/* ---------- faq ---------- */
 .faq-list{margin-bottom:3.5rem}
-.faq-item{background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;margin-bottom:.8rem;overflow:hidden;transition:border-color .25s}
-.faq-item.is-open{border-color:rgba(209,181,116,.35)}
-.faq-question{width:100%;padding:1.1rem 1.3rem;background:transparent;border:none;color:var(--text-title);font-family:inherit;font-size:.95rem;font-weight:700;text-align:right;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;transition:color .2s}
-.faq-question:hover{color:var(--accent-gold)}
-.faq-question i{transition:transform .3s,color .2s;color:var(--text-body);font-size:.78rem}
-.faq-item.is-open .faq-question i{transform:rotate(180deg);color:var(--accent-gold)}
+.faq-item{background:linear-gradient(150deg,var(--cardA),var(--cardB));border:1px solid var(--border-soft);border-radius:5px 15px 5px 15px;margin-bottom:.8rem;overflow:hidden;transition:border-color .25s;backdrop-filter:blur(9px)}
+.faq-item.is-open{border-color:rgba(255,59,87,.4)}
+.faq-question{width:100%;padding:1.05rem 1.3rem;background:transparent;border:none;color:var(--bone);font-size:.95rem;font-weight:700;text-align:right;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;transition:color .2s}
+.faq-question:hover{color:var(--crimson)}
+.faq-question i{transition:transform .3s,color .2s;color:var(--subtle);font-size:.75rem}
+.faq-item.is-open .faq-question i{transform:rotate(180deg);color:var(--crimson)}
 .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease}
-.faq-answer p{padding:0 1.3rem 1.2rem;font-size:.9rem;line-height:1.85}
-.faq-item.is-open .faq-answer{max-height:400px}
+.faq-answer p{padding:0 1.3rem 1.2rem;font-size:.9rem;line-height:1.9;color:var(--subtle)}
+.faq-item.is-open .faq-answer{max-height:420px}
 
-.rules-box{background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;padding:1.6rem 1.8rem;margin-bottom:3rem}
-.rules-box ul{padding-right:1.4rem}
-.rules-box li{margin-bottom:.6rem;font-size:.92rem;line-height:1.75}
+/* ---------- rules ---------- */
+.rules-box{background:linear-gradient(150deg,var(--cardA),var(--cardB));border:1px solid var(--border-soft);border-radius:5px 18px 5px 18px;padding:1.8rem;backdrop-filter:blur(9px)}
+.rules-box ul{list-style:none;padding:0}
+.rules-box li{position:relative;padding:0 1.6rem .7rem 0;margin-bottom:.6rem;font-size:.92rem;line-height:1.8}
+.rules-box li::before{content:"\25C6";position:absolute;right:0;top:.15rem;color:var(--crimson);font-size:.6rem}
+.rules-box p{text-align:center;color:var(--subtle)}
 
-.cta-section{padding:3.5rem 2rem;text-align:center;background:radial-gradient(ellipse at center,rgba(209,181,116,.12),transparent 70%),var(--card-bg);border:1px solid rgba(209,181,116,.25);border-radius:18px;margin-bottom:3rem;position:relative;overflow:hidden}
-.cta-section::before{content:"エレボスの王国";position:absolute;top:50%;right:-40px;transform:translateY(-50%);font-family:"Shippori Mincho B1",serif;font-size:3.5rem;color:rgba(209,181,116,.05);writing-mode:vertical-rl;letter-spacing:.3em;pointer-events:none}
-.cta-section h2{font-family:"Aref Ruqaa",serif;font-size:clamp(1.8rem,4.5vw,2.6rem);color:var(--text-title);margin-bottom:.6rem;font-weight:700}
-.cta-section p{max-width:520px;margin:0 auto 1.6rem;font-size:.95rem}
+/* ---------- cta ---------- */
+.cta-section{padding:3.6rem 2rem;text-align:center;border:1px solid rgba(255,59,87,.3);border-radius:6px 24px 6px 24px;margin-bottom:3.2rem;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,rgba(255,59,87,.12),transparent 70%),linear-gradient(150deg,var(--cardA),var(--cardB))}
+.cta-section::before{content:"エレボスの王国";position:absolute;top:50%;left:-30px;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font:700 3.2rem "Shippori Mincho B1",serif;color:rgba(255,59,87,.06);letter-spacing:.28em;pointer-events:none}
+.cta-section h2{font:700 clamp(1.7rem,4.4vw,2.5rem) "Aref Ruqaa",serif;color:var(--bone);margin-bottom:.6rem}
+.cta-section p{max-width:520px;margin:0 auto 1.7rem;font-size:.95rem}
 
-.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(6px);display:none;justify-content:center;align-items:center;padding:1.5rem;z-index:2000;overflow-y:auto}
+/* ---------- footer ---------- */
+footer{position:relative;z-index:2;text-align:center;padding:2.6rem 1.5rem 2.2rem;background:rgba(6,6,10,.7);border-top:1px solid var(--border-soft);font-size:.85rem;color:var(--subtle);backdrop-filter:blur(10px)}
+.foot-brand{font:800 15px "Cinzel",serif;letter-spacing:.4em;color:var(--bone);margin-bottom:8px}
+.footer-jp{font:500 12px "Shippori Mincho B1";color:#ff7d92;opacity:.7;margin-top:.35rem;letter-spacing:.14em}
+
+/* ---------- modal ---------- */
+.modal-overlay{position:fixed;inset:0;background:rgba(3,3,6,.82);backdrop-filter:blur(10px);display:none;justify-content:center;align-items:center;padding:1.5rem;z-index:2000;overflow-y:auto}
 .modal-overlay.is-open{display:flex}
-.modal-card{background:#181820;border-radius:18px;max-width:620px;width:100%;max-height:92vh;overflow-y:auto;border:1px solid var(--border-color);box-shadow:0 20px 60px rgba(0,0,0,.7);position:relative;scrollbar-width:thin;scrollbar-color:rgba(209,181,116,.3) transparent}
+.modal-card{background:linear-gradient(160deg,#17151f,#0e0d14);border-radius:6px 20px 6px 20px;max-width:620px;width:100%;max-height:92vh;overflow-y:auto;border:1px solid var(--border-soft);box-shadow:0 24px 70px rgba(0,0,0,.75);position:relative;scrollbar-width:thin;scrollbar-color:rgba(255,59,87,.35) transparent}
+body.light .modal-card{background:linear-gradient(160deg,#fff,#faf6ef)}
 .modal-card::-webkit-scrollbar{width:6px}
-.modal-card::-webkit-scrollbar-thumb{background:rgba(209,181,116,.3);border-radius:3px}
-.anime-cover{height:220px;background-size:cover;background-position:center;background-color:#1a1a22;position:relative}
-.anime-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(24,24,32,.85) 90%,#181820 100%)}
-.modal-close{position:absolute;top:12px;left:12px;background:rgba(0,0,0,.65);color:#fff;border:1px solid rgba(255,255,255,.1);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:1.3rem;line-height:1;z-index:5;transition:background .2s}
-.modal-close:hover{background:var(--accent-muted)}
-.anime-info-bar{display:flex;align-items:flex-end;gap:16px;padding:0 1.5rem;margin-top:-55px;position:relative;z-index:3}
-.anime-poster{width:105px;height:105px;border-radius:14px;border:3px solid #181820;background-color:#1a1a22;background-size:cover;background-position:center;flex-shrink:0;box-shadow:0 8px 25px rgba(0,0,0,.6)}
-.anime-head{flex:1;padding-bottom:6px}
-.modal-title{font-size:1.5rem;color:var(--text-title);margin-bottom:.4rem;font-weight:700;line-height:1.2}
-.anime-stats{display:flex;flex-wrap:wrap;gap:12px;font-size:.78rem;color:var(--text-body)}
-.anime-stats span{display:inline-flex;align-items:center;gap:5px}
-.anime-stats i{color:var(--accent-gold);font-size:.75rem}
+.modal-card::-webkit-scrollbar-thumb{background:rgba(255,59,87,.35);border-radius:3px}
+.anime-cover{height:220px;background-size:cover;background-position:center;background-color:#15121a;position:relative}
+.anime-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,rgba(16,14,22,.9) 88%,#12101a 100%)}
+body.light .anime-cover::after{background:linear-gradient(180deg,transparent 25%,rgba(255,255,255,.92) 88%,#fff 100%)}
+.modal-close{position:absolute;top:12px;left:12px;width:37px;height:37px;background:rgba(0,0,0,.65);color:#fff;border:1px solid rgba(255,255,255,.15);border-radius:9px 2px 9px 2px;cursor:pointer;font-size:1.2rem;line-height:1;z-index:5;transition:.2s}
+.modal-close:hover{background:var(--crimson)}
+.anime-info-bar{display:flex;align-items:flex-end;gap:16px;padding:0 1.5rem;margin-top:-56px;position:relative;z-index:3}
+.anime-poster{width:106px;height:106px;border-radius:6px 16px 6px 16px;border:2px solid #1a1822;background-color:#15121a;background-size:cover;background-position:center;flex-shrink:0;box-shadow:0 10px 28px rgba(0,0,0,.65)}
+body.light .anime-poster{border-color:#fff}
+.anime-head{flex:1;padding-bottom:7px;min-width:0}
+.modal-title{font-size:1.45rem;color:var(--bone);margin-bottom:.4rem;font-weight:800;line-height:1.25}
+.anime-stats{display:flex;flex-wrap:wrap;gap:12px;font-size:.78rem;color:var(--subtle)}
+.anime-stats span{display:inline-flex;align-items:center;gap:6px}
+.anime-stats i{color:var(--crimson);font-size:.75rem}
 .anime-status-row{display:flex;align-items:center;gap:10px;padding:1rem 1.5rem 0;flex-wrap:wrap}
-.anime-status-row .badge-tag{position:static;font-size:.72rem;padding:4px 12px}
-.modal-body{padding:1.4rem 1.5rem 1.8rem}
-.founder-card{display:flex;align-items:center;gap:12px;padding:.9rem 1rem;background:linear-gradient(135deg,rgba(209,181,116,.08),rgba(209,181,116,.02));border:1px solid rgba(209,181,116,.25);border-radius:12px;margin-bottom:1.4rem}
-.founder-avatar{width:48px;height:48px;border-radius:50%;border:2px solid var(--accent-gold);background-color:#1a1a22;background-size:cover;background-position:center;flex-shrink:0}
-.founder-info{flex:1;display:flex;flex-direction:column;line-height:1.3}
-.founder-label{font-size:.7rem;color:var(--accent-gold-soft);letter-spacing:.05em;text-transform:uppercase;opacity:.85}
-.founder-info strong{color:var(--text-title);font-size:.98rem;font-weight:700;margin-top:2px}
-.founder-info small{color:var(--text-body);font-size:.75rem;opacity:.75}
-.founder-card > i{color:var(--accent-gold);font-size:1.3rem;opacity:.6}
-.modal-section-h{font-size:.92rem;color:var(--accent-gold);font-weight:700;margin:1.2rem 0 .5rem;display:flex;align-items:center;gap:6px}
-.modal-text{font-size:.9rem;line-height:1.8}
-
-.join-link-box{display:flex;align-items:center;gap:14px;margin-top:1.4rem;padding:1rem 1.2rem;background:linear-gradient(135deg,rgba(37,211,102,.14),rgba(37,211,102,.03));border:1px solid rgba(37,211,102,.4);border-radius:12px;transition:all .2s}
-.join-link-box:hover{border-color:var(--accent-whatsapp);box-shadow:0 4px 16px rgba(37,211,102,.15)}
-.join-link-box > i{color:var(--accent-whatsapp);font-size:1.8rem;flex-shrink:0}
-.join-link-content{flex:1;display:flex;flex-direction:column;line-height:1.3}
-.join-link-label{font-size:.72rem;color:var(--text-body);opacity:.8}
-.join-link-content a{color:#7ef3a3;font-weight:700;font-size:.95rem;text-decoration:none;margin-top:2px;transition:color .2s}
+.anime-status-row .badge-tag{position:static;font-size:.72rem;padding:4px 13px}
+.modal-body{padding:1.4rem 1.5rem 1.9rem}
+.founder-card{display:flex;align-items:center;gap:13px;padding:.95rem 1.05rem;background:linear-gradient(135deg,var(--soft-crimson),transparent);border:1px solid rgba(255,59,87,.28);border-radius:5px 15px 5px 15px;margin-bottom:1.4rem}
+.founder-avatar{width:50px;height:50px;border-radius:50%;border:2px solid var(--crimson);background-color:#15121a;background-size:cover;background-position:center;flex-shrink:0}
+.founder-info{flex:1;display:flex;flex-direction:column;line-height:1.35;min-width:0}
+.founder-label{font:600 8.5px "Cinzel",serif;color:#ff7d92;letter-spacing:.26em}
+.founder-info strong{color:var(--bone);font-size:.98rem;font-weight:800;margin-top:3px}
+.founder-info small{color:var(--subtle);font-size:.75rem}
+.founder-card>i{color:var(--crimson);font-size:1.25rem;opacity:.75}
+.modal-section-h{font-size:.92rem;color:#ff7d92;font-weight:800;margin:1.2rem 0 .5rem;display:flex;align-items:center;gap:8px}
+.modal-text{font-size:.9rem;line-height:1.9;color:var(--muted)}
+.join-link-box{display:flex;align-items:center;gap:14px;margin-top:1.4rem;padding:1rem 1.2rem;background:linear-gradient(135deg,rgba(37,211,102,.13),rgba(37,211,102,.03));border:1px solid rgba(37,211,102,.4);border-radius:5px 15px 5px 15px;transition:.2s}
+.join-link-box:hover{border-color:var(--wa);box-shadow:0 5px 18px rgba(37,211,102,.16)}
+.join-link-box>i{color:var(--wa);font-size:1.8rem;flex-shrink:0}
+.join-link-content{flex:1;display:flex;flex-direction:column;line-height:1.35}
+.join-link-label{font-size:.72rem;color:var(--subtle)}
+.join-link-content a{color:#7ef3a3;font-weight:800;font-size:.95rem;text-decoration:none;margin-top:3px;transition:.2s}
 .join-link-content a:hover{color:#fff;text-decoration:underline}
 .join-link-box.is-locked{opacity:.5;pointer-events:none;filter:grayscale(.6)}
-.status-box{display:none;margin-top:1.4rem;padding:.9rem 1rem;border-radius:8px;font-size:.87rem;line-height:1.6;align-items:flex-start;gap:10px}
-.status-box i{margin-top:3px}
+.status-box{display:none;margin-top:1.4rem;padding:.95rem 1.05rem;border-radius:6px 2px 6px 2px;font-size:.87rem;line-height:1.7;align-items:flex-start;gap:10px}
+.status-box i{margin-top:4px}
 .status-box.is-visible{display:flex}
-.status-box.success{background:rgba(113,191,154,.1);border:1px solid rgba(113,191,154,.35);color:#a7e0c2}
-.status-box.warn{background:rgba(217,164,65,.1);border:1px solid rgba(217,164,65,.35);color:#f0d79a}
-.btn-action{display:block;width:100%;padding:.85rem;background:linear-gradient(135deg,var(--accent-gold),#a88743);color:#0a0a0f;border:none;border-radius:8px;font-size:.95rem;font-weight:700;font-family:inherit;cursor:pointer;margin-top:1.4rem;transition:transform .15s,box-shadow .2s}
-.btn-action:hover{box-shadow:0 6px 22px rgba(209,181,116,.4)}
+.status-box.success{background:var(--soft-green);border:1px solid rgba(113,191,154,.4);color:var(--green)}
+.status-box.warn{background:rgba(217,164,65,.1);border:1px solid rgba(217,164,65,.4);color:#e8c87a}
+.btn-action{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:.9rem;background:linear-gradient(135deg,#ff5c74,#a01b34);color:#fff;border:none;border-radius:5px 14px 5px 14px;font-size:.95rem;font-weight:800;cursor:pointer;margin-top:1.4rem;transition:transform .15s,box-shadow .2s}
+.btn-action:hover{box-shadow:0 8px 26px rgba(255,59,87,.4)}
 .btn-action:active{transform:scale(.99)}
-.btn-action[disabled]{opacity:.4;cursor:not-allowed;background:#3a3a48;color:var(--text-body);box-shadow:none}
-.btn-leave{display:none;width:100%;padding:.6rem;background:transparent;color:var(--text-body);border:1px solid var(--border-color);border-radius:6px;font-size:.82rem;font-family:inherit;cursor:pointer;margin-top:.7rem;transition:all .2s}
-.btn-leave:hover{color:var(--accent-muted);border-color:rgba(184,110,120,.4)}
+.btn-action[disabled]{opacity:.45;cursor:not-allowed;background:#3a3a48;color:var(--muted);box-shadow:none}
+.btn-leave{display:none;width:100%;padding:.65rem;background:transparent;color:var(--subtle);border:1px solid var(--border-soft);border-radius:5px 12px 5px 12px;font-size:.82rem;cursor:pointer;margin-top:.7rem;transition:.2s}
+.btn-leave:hover{color:var(--crimson);border-color:var(--border)}
 .btn-leave.is-visible{display:block}
-.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:#232330;color:var(--text-title);padding:.85rem 1.5rem;border-radius:8px;border:1px solid var(--border-color);font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:3000;max-width:90vw;text-align:center;box-shadow:0 8px 25px rgba(0,0,0,.4)}
+
+/* ---------- toast / empty ---------- */
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:#1c1a26;color:var(--bone);padding:.9rem 1.6rem;border-radius:5px 15px 5px 15px;border:1px solid var(--border-soft);font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:3000;max-width:90vw;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .toast.is-visible{opacity:1;transform:translate(-50%,0)}
-footer{text-align:center;padding:2.2rem 1.5rem;background:var(--header-bg);font-size:.85rem;border-top:1px solid var(--border-color)}
-footer .footer-jp{font-family:"Shippori Mincho B1",serif;color:var(--accent-gold-soft);opacity:.6;margin-top:.3rem;font-size:.78rem;letter-spacing:.1em}
+.empty-state{grid-column:1/-1;text-align:center;padding:3rem 1.5rem;color:var(--subtle);background:var(--cardA);border:1px dashed var(--border-soft);border-radius:5px 16px 5px 16px}
+.empty-state i{font-size:2rem;color:var(--crimson);margin-bottom:1rem;display:block;opacity:.7}
 
-@media(max-width:900px){.hero-vertical{display:none}.royal-hero{min-height:auto;padding:3.5rem 1.5rem 3rem}}
-@media(max-width:720px){.stats-bar{grid-template-columns:repeat(2,1fr);gap:1.2rem;padding:1.5rem 1rem}.stats-bar::before{font-size:5rem}}
-@media(max-width:600px){.guilds-grid{grid-template-columns:1fr;gap:1.2rem}.anime-cover{height:170px}.anime-poster{width:80px;height:80px}.modal-title{font-size:1.2rem}.modal-body{padding:1.2rem 1.2rem 1.5rem}.anime-info-bar{padding:0 1.2rem;margin-top:-45px}.anime-status-row{padding:.8rem 1.2rem 0}.logo-sub{display:none}.logo-jp{display:none}.membership-banner{flex-wrap:wrap}.membership-banner button{margin-right:0;width:100%}.hero-actions{flex-direction:column}.btn-primary,.btn-secondary{width:100%;justify-content:center}}
-.empty-state{grid-column:1/-1;text-align:center;padding:3rem 1.5rem;color:var(--text-body);background:var(--card-bg);border:1px dashed var(--border-color);border-radius:12px}
-.empty-state i{font-size:2rem;color:var(--accent-gold);margin-bottom:1rem;display:block;opacity:.6}
+/* ---------- responsive ---------- */
+@media(max-width:1000px){
+  .hero-vertical{display:none}
+  .legend-wrap{grid-template-columns:1fr}
+  .founder-portrait{max-width:320px;margin:0 auto}
+}
+@media(max-width:720px){
+  .stats-bar{grid-template-columns:repeat(2,1fr);gap:1.2rem;padding:1.6rem 1rem}
+  .stats-bar::before{font-size:5rem}
+}
+@media(max-width:600px){
+  .royal-hero{min-height:auto;padding:130px 16px 90px}
+  .hero-actions{flex-direction:column}
+  .btn-primary,.btn-secondary{width:100%;justify-content:center}
+  .guilds-grid{grid-template-columns:1fr;gap:1.2rem}
+  .anime-cover{height:175px}
+  .anime-poster{width:82px;height:82px}
+  .modal-title{font-size:1.2rem}
+  .modal-body{padding:1.2rem 1.2rem 1.5rem}
+  .anime-info-bar{padding:0 1.2rem;margin-top:-46px}
+  .anime-status-row{padding:.8rem 1.2rem 0}
+  .membership-banner{flex-wrap:wrap}
+  .membership-banner button{margin-right:0;width:100%}
+  .sec-ghost{font-size:4.4rem;top:-22px}
+  .cta-section::before{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  html{scroll-behavior:auto}
+}
+@media print{
+  body::before,.grain,#space,#cDot,#cRing,.topbar,.petals,.progress,.marquee,#loader,#menuOverlay{display:none !important}
+  body{background:#fff;color:#222}
+}
 </style>
+<base target="_blank">
 </head>
-<body>
+<body id="top">
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
 
-<header>
-  <div class="nav-container">
-    <a href="#" class="logo">
-      <i class="fa-solid fa-crown"></i>
-      <span>إيريبوس</span>
-      <span class="logo-jp">エレボス</span>
-      <span class="logo-sub">王国 · Kingdom</span>
+<div id="loader" aria-hidden="true">
+  <div class="loader-core">
+    <div class="loader-rings"><i></i><i></i><i></i><b>王</b></div>
+    <div class="loader-word">EREBUS</div>
+    <div class="loader-sub">انخفض إلى الهاوية…</div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+</div>
+
+<div id="cDot" aria-hidden="true"></div>
+<div id="cRing" aria-hidden="true"></div>
+<canvas id="space" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<header class="topbar">
+  <div class="top-inner">
+    <a class="logo" href="#top" aria-label="مملكة إيريبوس">
+      <span class="brand-mark" aria-hidden="true">王</span>
+      <span class="logo-txt"><span class="logo-name">مملكة إيريبوس</span><span class="logo-jp">エレボス · 王国</span></span>
     </a>
-    <a href="erebus-admin.html" style="color:var(--accent-gold);font-size:.85rem;text-decoration:none;padding:.4rem .9rem;border:1px solid rgba(209,181,116,.3);border-radius:6px"><i class="fa-solid fa-lock"></i> الإدارة</a>
+    <nav class="top-links" aria-label="التنقل الرئيسي">
+      <a href="#guilds">النقابات</a>
+      <a href="#legend">الأسطورة</a>
+      <a href="#features">المميزات</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="#rules">القوانين</a>
+      <a href="#cta">الانضمام</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn" href="erebus-admin.html" title="الإدارة" aria-label="لوحة الإدارة"><i class="fa-solid fa-lock"></i></a>
+      <div class="font-control" role="group" aria-label="حجم الخط">
+        <button type="button" data-size="small" aria-label="تصغير الخط">A−</button>
+        <button class="label" type="button" disabled>عادي</button>
+        <button type="button" data-size="large" aria-label="تكبير الخط">A+</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع إلى الفاتح" aria-pressed="false" type="button">☀</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    </div>
   </div>
 </header>
 
-<nav>
-  <ul class="nav-links">
-    <li><a href="#guilds" class="active">النقابات</a></li>
-    <li><a href="#features">المميزات</a></li>
-    <li><a href="#faq">الأسئلة الشائعة</a></li>
-    <li><a href="#rules">القوانين</a></li>
-    <li><a href="#cta">الانضمام</a></li>
-  </ul>
-</nav>
+<div id="menuOverlay" role="dialog" aria-modal="true" aria-label="قائمة الأقسام">
+  <button class="icon-btn" id="menuClose" aria-label="إغلاق القائمة" type="button">✕</button>
+  <a class="mlink" href="#guilds"><span class="mk">団</span>النقابات<span class="mi"><i class="fa-solid fa-people-group"></i></span></a>
+  <a class="mlink" href="#legend"><span class="mk">伝</span>الأسطورة<span class="mi"><i class="fa-solid fa-heart-crack"></i></span></a>
+  <a class="mlink" href="#features"><span class="mk">宝</span>المميزات<span class="mi"><i class="fa-solid fa-gem"></i></span></a>
+  <a class="mlink" href="#faq"><span class="mk">問</span>الأسئلة الشائعة<span class="mi"><i class="fa-solid fa-circle-question"></i></span></a>
+  <a class="mlink" href="#rules"><span class="mk">律</span>القوانين<span class="mi"><i class="fa-solid fa-scroll"></i></span></a>
+  <a class="mlink" href="#cta"><span class="mk">門</span>الانضمام<span class="mi"><i class="fa-solid fa-door-open"></i></span></a>
+</div>
 
 <section class="royal-hero">
-  <div class="hero-glow"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-glow g2" aria-hidden="true"></div>
   <div class="petals" id="petals"></div>
-  <span class="hero-vertical hero-vertical-left">エレボス</span>
-  <span class="hero-vertical hero-vertical-right">王国</span>
+  <span class="hero-vertical left" aria-hidden="true">エレボス</span>
+  <span class="hero-vertical right" aria-hidden="true">王国</span>
   <div class="hero-content">
-    <div class="crest"><span class="crest-char">Ε</span></div>
-    <div class="hero-jp">エレボス</div>
-    <h1 class="hero-ar">إيريبوس</h1>
-    <div class="hero-divider"><span>✦</span></div>
-    <div class="hero-sub">EREBUS NO ŌKOKU · KINGDOM OF EREBUS</div>
-    <p class="hero-desc" id="heroDesc">مملكة هادئة تجمع عشاق الأنمي الياباني في نقابات مستقلة ومحمية، في ظل الغموض، الخصوصية، والاحترام المتبادل.</p>
-    <div class="hero-actions">
+    <div class="crest anim d1"><span class="crest-char">王</span></div>
+    <div class="hero-jp anim d2">エレボス</div>
+    <h1 class="hero-ar anim d2">إيريبوس</h1>
+    <div class="hero-divider anim d3"><span>✦</span></div>
+    <div class="hero-sub anim d3">EREBUS NO ŌKOKU · KINGDOM OF EREBUS</div>
+    <p class="hero-desc anim d4" id="heroDesc">مملكة هادئة تجمع عشاق الأنمي الياباني في نقابات مستقلة ومحمية، في ظل الغموض، الخصوصية، والاحترام المتبادل.</p>
+    <div class="hero-actions anim d5">
       <a href="#guilds" class="btn-primary"><i class="fa-solid fa-people-group"></i> استكشف النقابات</a>
       <a href="#cta" class="btn-secondary"><i class="fa-solid fa-arrow-left"></i> انضم الآن</a>
     </div>
   </div>
 </section>
 
-<main class="container">
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track">
+    <span>EREBUS — エレボス — الهاوية — KINGDOM OF EREBUS — 王国 — ASCEND FROM THE ABYSS</span>
+    <span>EREBUS — エレボス — الهاوية — KINGDOM OF EREBUS — 王国 — ASCEND FROM THE ABYSS</span>
+  </div>
+</div>
 
-  <div class="stats-bar">
+<main class="container" id="main">
+
+  <div class="stats-bar" data-reveal>
     <div class="stat"><div class="stat-number" id="statMembers">—</div><div class="stat-label">عضو مسجل</div></div>
     <div class="stat"><div class="stat-number" id="statGuilds">—</div><div class="stat-label">نقابة نشطة</div></div>
     <div class="stat"><div class="stat-number" id="statSupport">—</div><div class="stat-label">ساعة دعم</div></div>
@@ -271,32 +490,84 @@ footer .footer-jp{font-family:"Shippori Mincho B1",serif;color:var(--accent-gold
     <button onclick="leaveCurrentGuild()"><i class="fa-solid fa-right-from-bracket"></i> مغادرة</button>
   </div>
 
-  <h2 class="section-title" id="guilds"><i class="fa-solid fa-people-group"></i> النقابات</h2>
-  <div class="filters">
-    <button class="filter-btn is-active" data-filter="all">الكل</button>
-    <button class="filter-btn" data-filter="boys">شباب</button>
-    <button class="filter-btn" data-filter="girls">بنات</button>
-  </div>
-  <div class="guilds-grid" id="guildsGrid">
-    <div class="empty-state"><i class="fa-solid fa-spinner fa-spin"></i><p>جارٍ تحميل النقابات...</p></div>
-  </div>
+  <section class="block" id="guilds" aria-labelledby="guildsTitle">
+    <div class="sec-head" data-reveal>
+      <span class="sec-ghost" aria-hidden="true">団</span>
+      <div class="sec-eyebrow">GUILDS — 団結</div>
+      <h2 id="guildsTitle"><i class="fa-solid fa-people-group"></i> النقابات</h2>
+      <p class="sec-lead">اختر نقابتك — كل نقابة مملكة صغيرة بخصوصيتها وقيادتها وقوانينها.</p>
+    </div>
+    <div class="filters" data-reveal style="--d:.1s">
+      <button class="filter-btn is-active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="boys">شباب</button>
+      <button class="filter-btn" data-filter="girls">بنات</button>
+    </div>
+    <div class="guilds-grid" id="guildsGrid">
+      <div class="empty-state"><i class="fa-solid fa-spinner fa-spin"></i><p>جارٍ تحميل النقابات...</p></div>
+    </div>
+  </section>
 
-  <h2 class="section-title" id="features"><i class="fa-solid fa-gem"></i> مميزات المملكة</h2>
-  <div class="features-grid" id="featuresGrid">
-    <div class="empty-state"><i class="fa-solid fa-spinner fa-spin"></i></div>
-  </div>
+  <section class="block" id="legend" aria-labelledby="legendTitle">
+    <div class="sec-head" data-reveal>
+      <span class="sec-ghost" aria-hidden="true">伝</span>
+      <div class="sec-eyebrow">LEGEND — 伝説</div>
+      <h2 id="legendTitle"><i class="fa-solid fa-heart-crack"></i> أسطورة المؤسس</h2>
+    </div>
+    <div class="legend-wrap">
+      <figure class="founder-portrait" data-reveal>
+        <img src="https://i.postimg.cc/Fsy2sJqx/5827774144387420434.jpg" alt="مؤسس مملكة إيريبوس" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22500%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%2315121a%22/%3E%3Ctext x=%2250%25%22 y=%2254%25%22 text-anchor=%22middle%22 fill=%22%23ff3b57%22 font-size=%2220%22 font-family=%22sans-serif%22%3EEREBUS%3C/text%3E%3C/svg%3E'">
+        <figcaption>مؤسس المملكة<small>THE FOUNDER · 創設者</small></figcaption>
+      </figure>
+      <div class="legend-text" data-reveal style="--d:.12s">
+        <p class="quote-line">عشقَ مؤسسُ هذه المملكة فتاةً أعطته كلَّ خيرها وكلَّ حبِّها،<br>فما بادلته الحبَّ… وتركتْه، ورحلت.</p>
+        <p class="legend-sub">من وجعه وُلدت إيريبوس؛ مملكةٌ بُنيت على أنقاض قلبٍ صبور، ليكون لكلّ من ضاع في الحبّ مكانًا يحتمي فيه. هذه الكلمات بخطّ يده، بقيت ذكرى معلّقة في قلب العرش.</p>
+        <div class="video-frame">
+          <div class="video-inner">
+            <video controls preload="metadata" playsinline poster="https://i.postimg.cc/Fsy2sJqx/5827774144387420434.jpg">
+              <source src="founder-legend.mp4" type="video/mp4">
+              متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+          </div>
+        </div>
+        <p class="video-note"><i class="fa-solid fa-feather-pointed"></i> بخطّ يده… ذكرى معلّقة في قلب العرش — أحمد جيلاني</p>
+      </div>
+    </div>
+  </section>
 
-  <h2 class="section-title" id="faq"><i class="fa-solid fa-circle-question"></i> الأسئلة الشائعة</h2>
-  <div class="faq-list" id="faqList">
-    <div class="empty-state"><i class="fa-solid fa-spinner fa-spin"></i></div>
-  </div>
+  <section class="block" id="features" aria-labelledby="featuresTitle">
+    <div class="sec-head" data-reveal>
+      <span class="sec-ghost" aria-hidden="true">宝</span>
+      <div class="sec-eyebrow">FEATURES — 宝物</div>
+      <h2 id="featuresTitle"><i class="fa-solid fa-gem"></i> مميزات المملكة</h2>
+    </div>
+    <div class="features-grid" id="featuresGrid">
+      <div class="empty-state"><i class="fa-solid fa-spinner fa-spin"></i></div>
+    </div>
+  </section>
 
-  <h2 class="section-title" id="rules"><i class="fa-solid fa-scroll"></i> قوانين المملكة</h2>
-  <div class="rules-box" id="rulesBox">
-    <ul><li>جارٍ التحميل...</li></ul>
-  </div>
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="sec-head" data-reveal>
+      <span class="sec-ghost" aria-hidden="true">問</span>
+      <div class="sec-eyebrow">FAQ — 質問</div>
+      <h2 id="faqTitle"><i class="fa-solid fa-circle-question"></i> الأسئلة الشائعة</h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="empty-state"><i class="fa-solid fa-spinner fa-spin"></i></div>
+    </div>
+  </section>
 
-  <div class="cta-section" id="cta">
+  <section class="block" id="rules" aria-labelledby="rulesTitle">
+    <div class="sec-head" data-reveal>
+      <span class="sec-ghost" aria-hidden="true">律</span>
+      <div class="sec-eyebrow">RULES — 律法</div>
+      <h2 id="rulesTitle"><i class="fa-solid fa-scroll"></i> قوانين المملكة</h2>
+    </div>
+    <div class="rules-box" id="rulesBox" data-reveal style="--d:.1s">
+      <ul><li>جارٍ التحميل...</li></ul>
+    </div>
+  </section>
+
+  <div class="cta-section" id="cta" data-reveal>
     <h2 id="ctaTitle">هل أنت مستعد للانضمام؟</h2>
     <p id="ctaDesc">اختر نقابتك وابدأ رحلتك في مملكة إيريبوس.</p>
     <a href="#guilds" class="btn-primary"><i class="fa-solid fa-rocket"></i> ابدأ الآن</a>
@@ -304,11 +575,11 @@ footer .footer-jp{font-family:"Shippori Mincho B1",serif;color:var(--accent-gold
 </main>
 
 <footer>
-  <div>© 2025 مملكة إيريبوس · جميع الحقوق محفوظة</div>
+  <div class="foot-brand">EREBUS — エレボス</div>
+  <div>© 2026 مملكة إيريبوس · جميع الحقوق محفوظة</div>
   <div class="footer-jp">エレボスの王国 · KINGDOM OF EREBUS</div>
 </footer>
 
-<!-- GUILD MODAL -->
 <div class="modal-overlay" id="guildModal" role="dialog" aria-modal="true">
   <div class="modal-card">
     <div class="anime-cover" id="modalCover">
@@ -338,7 +609,7 @@ footer .footer-jp{font-family:"Shippori Mincho B1",serif;color:var(--accent-gold
         </div>
         <i class="fa-solid fa-crown"></i>
       </div>
-      <h4 class="modal-section-h"><i class="fa-solid fa-info-circle"></i> عن النقابة</h4>
+      <h4 class="modal-section-h"><i class="fa-solid fa-circle-info"></i> عن النقابة</h4>
       <p class="modal-text" id="modalDesc">—</p>
       <h4 class="modal-section-h"><i class="fa-solid fa-scroll"></i> القوانين والخصوصية</h4>
       <p class="modal-text" id="modalRules">—</p>
@@ -357,11 +628,10 @@ footer .footer-jp{font-family:"Shippori Mincho B1",serif;color:var(--accent-gold
 </div>
 
 <div class="toast" id="toast"></div>
-
 <script type="module">
-import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js';
-import { getAuth, signInAnonymously, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js';
-import { getFirestore, collection, doc, getDoc, onSnapshot, setDoc, deleteDoc, serverTimestamp } from 'https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js';
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
+import { getAuth, signInAnonymously, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
+import { getFirestore, collection, doc, getDoc, onSnapshot, setDoc, deleteDoc, serverTimestamp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 
 const firebaseConfig = {
   apiKey: 'AIzaSyAcUqWDa0EjleCap1c3SKvZzs0fTCwQat8',
@@ -371,7 +641,7 @@ const firebaseConfig = {
   appId: '1:995001170019:web:50552f977d75150f6a2056'
 };
 
-const DEFAULT_IMAGE = 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="100%" height="100%" fill="#1a1a22"/><text x="50%" y="54%" text-anchor="middle" fill="#d1b574" font-size="20" font-family="sans-serif">Erebus</text></svg>');
+const DEFAULT_IMAGE = 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="100%" height="100%" fill="#15121a"/><text x="50%" y="54%" text-anchor="middle" fill="#ff3b57" font-size="20" font-family="sans-serif">Erebus</text></svg>');
 const DEFAULT_CONTENT = {
   heroTitle:'مملكة إيريبوس', heroSub:'EREBUS NO ŌKOKU · KINGDOM OF EREBUS',
   heroDescription:'مملكة هادئة تجمع عشاق الأنمي الياباني في نقابات مستقلة ومحمية.',
@@ -399,8 +669,118 @@ function toast(msg) {
   state.toastTimer = setTimeout(() => el.classList.remove('is-visible'), 3200);
 }
 
-/* ===== PETALS ===== */
-function spawnPetals() {
+/* ================= UI: PRELOADER / CURSOR / CANVAS ================= */
+const body = document.body;
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const loader = $('loader');
+function finishLoad(){ loader.classList.add('done'); body.classList.add('loaded'); }
+setTimeout(finishLoad, 1700);
+window.addEventListener('load', () => setTimeout(finishLoad, 300));
+
+const cDot = $('cDot'), cRing = $('cRing');
+let mx = innerWidth/2, my = innerHeight/2, rx = mx, ry = my;
+addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cDot.style.left = mx+'px'; cDot.style.top = my+'px'; }, {passive:true});
+(function loopCursor(){ rx += (mx-rx)*.14; ry += (my-ry)*.14; cRing.style.left = rx+'px'; cRing.style.top = ry+'px'; requestAnimationFrame(loopCursor); })();
+document.addEventListener('mouseover', e => { if(e.target.closest('a,button,.guild-card,.feature-card,.faq-question,input,video')) body.classList.add('cur-hover'); });
+document.addEventListener('mouseout', e => { if(!e.relatedTarget || !e.relatedTarget.closest('a,button,.guild-card,.feature-card,.faq-question,input,video')) body.classList.remove('cur-hover'); });
+
+const cv = $('space'), ctx2 = cv.getContext('2d');
+let W, H, stars = [], embers = [], pmx = .5, pmy = .5;
+function resize(){
+  W = cv.width = innerWidth; H = cv.height = innerHeight;
+  stars = Array.from({length: Math.min(140, W/10)}, () => ({ x: Math.random()*W, y: Math.random()*H, r: .4 + Math.random()*1.1, sp: .4 + Math.random()*1.4, ph: Math.random()*Math.PI*2, d: .3 + Math.random()*.7 }));
+  embers = Array.from({length: 22}, () => newEmber(true));
+}
+function newEmber(any){ return { x: Math.random()*W, y: any ? Math.random()*H : H + 12, vy: .18 + Math.random()*.42, r: .8 + Math.random()*1.8, hue: Math.random() < .7 ? '255,59,87' : '161,125,255', a: .25 + Math.random()*.5 }; }
+addEventListener('resize', resize); resize();
+addEventListener('mousemove', e => { pmx = e.clientX/W; pmy = e.clientY/H; }, {passive:true});
+let t = 0;
+function draw(){
+  t += .016;
+  ctx2.clearRect(0,0,W,H);
+  for(const s of stars){
+    ctx2.globalAlpha = .25 + .55*(.5 + .5*Math.sin(t*s.sp + s.ph));
+    ctx2.fillStyle = '#f4efe6';
+    ctx2.beginPath(); ctx2.arc(s.x + (pmx-.5)*22*s.d, s.y + (pmy-.5)*22*s.d, s.r, 0, 7); ctx2.fill();
+  }
+  for(let i=0;i<embers.length;i++){
+    let e = embers[i];
+    e.y -= e.vy; e.x += Math.sin(t*1.4 + e.y*.01)*.22;
+    if(e.y < -14) embers[i] = e = newEmber(false);
+    ctx2.globalAlpha = e.a * Math.min(1, e.y/(H*.28));
+    ctx2.fillStyle = 'rgba(' + e.hue + ',1)';
+    ctx2.shadowColor = 'rgba(' + e.hue + ',.9)'; ctx2.shadowBlur = 8;
+    ctx2.beginPath(); ctx2.arc(e.x, e.y, e.r, 0, 7); ctx2.fill();
+    ctx2.shadowBlur = 0;
+  }
+  ctx2.globalAlpha = 1;
+  if(!reduceMotion) requestAnimationFrame(draw);
+}
+draw();
+
+/* progress + to top via scroll */
+const progress = $('progress');
+addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  progress.style.width = (max > 0 ? scrollY/max*100 : 0) + '%';
+}, {passive:true});
+
+/* reveals */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+}, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+/* active nav */
+const navIO = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if(en.isIntersecting){
+      document.querySelectorAll('.top-links a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+    }
+  });
+}, {rootMargin:'-30% 0px -60% 0px'});
+['guilds','legend','features','faq','rules'].forEach(id => { const s = $(id); if(s) navIO.observe(s); });
+
+/* tilt */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches && !reduceMotion){
+  document.querySelectorAll('.guild-card,.feature-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left)/r.width - .5, y = (e.clientY - r.top)/r.height - .5;
+      card.style.transform = 'perspective(900px) rotateX(' + (-y*3.4).toFixed(2) + 'deg) rotateY(' + (x*4.2).toFixed(2) + 'deg) translateY(-5px)';
+    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+  });
+}
+
+/* theme */
+const themeBtn = $('themeBtn'), metaTheme = $('metaTheme');
+function applyTheme(light){
+  body.classList.toggle('light', light);
+  themeBtn.textContent = light ? '☾' : '☀';
+  themeBtn.setAttribute('aria-pressed', String(light));
+  themeBtn.setAttribute('aria-label', light ? 'تبديل الوضع إلى الداكن' : 'تبديل الوضع إلى الفاتح');
+  metaTheme.content = light ? '#f3efe8' : '#060609';
+  localStorage.setItem('erebusTheme', light ? 'light' : 'dark');
+}
+themeBtn.addEventListener('click', () => applyTheme(!body.classList.contains('light')));
+if(localStorage.getItem('erebusTheme') === 'light') applyTheme(true);
+
+/* font size */
+document.querySelectorAll('[data-size]').forEach(b => b.addEventListener('click', () => {
+  body.style.setProperty('--body-size', b.dataset.size === 'large' ? '18px' : '14px');
+}));
+
+/* mobile menu */
+const menuOverlay = $('menuOverlay'), menuBtn = $('menuBtn');
+function openMenu(){ menuOverlay.classList.add('open'); menuBtn.setAttribute('aria-expanded','true'); }
+function closeMenu(){ menuOverlay.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }
+menuBtn.addEventListener('click', openMenu);
+$('menuClose').addEventListener('click', closeMenu);
+menuOverlay.querySelectorAll('.mlink').forEach(a => a.addEventListener('click', closeMenu));
+
+/* petals */
+(function spawnPetals(){
   const box = $('petals');
   for (let i = 0; i < 18; i++) {
     const p = document.createElement('div');
@@ -411,53 +791,58 @@ function spawnPetals() {
     p.style.opacity = 0.4 + Math.random() * 0.4;
     box.appendChild(p);
   }
+})();
+
+/* ================= FIREBASE ================= */
+try {
+  app = initializeApp(firebaseConfig);
+  auth = getAuth(app);
+  db = getFirestore(app);
+} catch(e) {
+  console.warn('Firebase init failed:', e);
+  toast('تعذر الاتصال بقاعدة البيانات — سيتم عرض المحتوى الافتراضي.');
 }
-spawnPetals();
 
-/* ===== INIT FIREBASE ===== */
-app = initializeApp(firebaseConfig);
-auth = getAuth(app);
-db = getFirestore(app);
+if (auth) {
+  signInAnonymously(auth).catch(e => {
+    console.warn('Anonymous auth failed:', e.code);
+    toast('تحذير: تعذر الدخول التلقائي. بعض الميزات قد لا تعمل.');
+  });
 
-signInAnonymously(auth).catch(e => {
-  console.warn('Anonymous auth failed:', e.code);
-  toast('تحذير: تعذر الدخول التلقائي. بعض الميزات قد لا تعمل.');
-});
+  onAuthStateChanged(auth, user => {
+    currentUser = user;
+    if (user) loadMyMembership();
+  });
 
-onAuthStateChanged(auth, user => {
-  currentUser = user;
-  if (user) loadMyMembership();
-});
-
-/* ===== LIVE DATA ===== */
-onSnapshot(collection(db, 'guilds'), snap => {
-  state.guilds = snap.docs.map(d => ({ id: d.id, ...d.data() }))
-    .filter(g => g.active !== false)
-    .sort((a, b) => (Number(a.sortOrder)||0) - (Number(b.sortOrder)||0));
-  renderGuilds();
-  $('statGuilds').textContent = fmtNum(state.guilds.length);
-}, e => { console.warn('guilds:', e.code); toast('تعذر تحميل النقابات'); });
-
-onSnapshot(doc(db, 'siteContent', 'main'), snap => {
-  if (snap.exists()) {
-    state.siteContent = snap.data();
-    renderContent();
-  }
-}, e => console.warn('siteContent:', e.code));
-
-onSnapshot(collection(db, 'members'), snap => {
-  state.members = snap.docs.map(d => ({ uid: d.id, ...d.data() })).filter(m => m.active !== false);
-  $('statMembers').textContent = fmtNum(state.members.length);
-  if (currentUser) {
-    const mine = state.members.find(m => m.uid === currentUser.uid);
-    state.myMembership = mine || null;
-    updateMembershipBanner();
+  onSnapshot(collection(db, 'guilds'), snap => {
+    state.guilds = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+      .filter(g => g.active !== false)
+      .sort((a, b) => (Number(a.sortOrder)||0) - (Number(b.sortOrder)||0));
     renderGuilds();
-  }
-}, e => console.warn('members:', e.code));
+    $('statGuilds').textContent = fmtNum(state.guilds.length);
+  }, e => { console.warn('guilds:', e.code); toast('تعذر تحميل النقابات'); });
+
+  onSnapshot(doc(db, 'siteContent', 'main'), snap => {
+    if (snap.exists()) {
+      state.siteContent = snap.data();
+      renderContent();
+    }
+  }, e => console.warn('siteContent:', e.code));
+
+  onSnapshot(collection(db, 'members'), snap => {
+    state.members = snap.docs.map(d => ({ uid: d.id, ...d.data() })).filter(m => m.active !== false);
+    $('statMembers').textContent = fmtNum(state.members.length);
+    if (currentUser) {
+      const mine = state.members.find(m => m.uid === currentUser.uid);
+      state.myMembership = mine || null;
+      updateMembershipBanner();
+      renderGuilds();
+    }
+  }, e => console.warn('members:', e.code));
+}
 
 async function loadMyMembership() {
-  if (!currentUser) return;
+  if (!currentUser || !db) return;
   try {
     const s = await getDoc(doc(db, 'members', currentUser.uid));
     state.myMembership = s.exists() ? { uid: s.id, ...s.data() } : null;
@@ -476,7 +861,6 @@ function updateMembershipBanner() {
   }
 }
 
-/* ===== RENDER CONTENT ===== */
 function renderContent() {
   const c = state.siteContent;
   $('heroDesc').textContent = c.heroDescription || DEFAULT_CONTENT.heroDescription;
@@ -486,7 +870,6 @@ function renderContent() {
   $('ctaDesc').textContent = c.ctaDescription || DEFAULT_CONTENT.ctaDescription;
   document.title = (c.heroTitle || 'مملكة إيريبوس') + ' | 王国エレボス';
 
-  /* Features */
   const fg = $('featuresGrid');
   if (c.features && c.features.length) {
     fg.innerHTML = c.features.map(f => `
@@ -500,7 +883,6 @@ function renderContent() {
     fg.innerHTML = '<div class="empty-state"><i class="fa-solid fa-gem"></i><p>لا توجد مميزات معروضة بعد.</p></div>';
   }
 
-  /* FAQ */
   const fl = $('faqList');
   if (c.faqs && c.faqs.length) {
     fl.innerHTML = c.faqs.map(f => `
@@ -517,16 +899,14 @@ function renderContent() {
     fl.innerHTML = '<div class="empty-state"><i class="fa-solid fa-circle-question"></i><p>لا توجد أسئلة معروضة بعد.</p></div>';
   }
 
-  /* Rules */
   const rb = $('rulesBox');
   if (c.rules && c.rules.length) {
     rb.innerHTML = '<ul>' + c.rules.map(r => `<li>${esc(r)}</li>`).join('') + '</ul>';
   } else {
-    rb.innerHTML = '<p style="text-align:center;color:var(--text-body)">لا توجد قوانين منشورة بعد.</p>';
+    rb.innerHTML = '<p>لا توجد قوانين منشورة بعد.</p>';
   }
 }
 
-/* ===== RENDER GUILDS ===== */
 function renderGuilds() {
   const grid = $('guildsGrid');
   const filter = state.activeFilter;
@@ -569,7 +949,6 @@ document.querySelectorAll('.filter-btn').forEach(b => b.addEventListener('click'
   renderGuilds();
 }));
 
-/* ===== GUILD MODAL ===== */
 function openGuildModal(id) {
   const g = state.guilds.find(x => x.id === id);
   if (!g) return;
@@ -589,7 +968,6 @@ function openGuildModal(id) {
   $('modalDesc').textContent = g.desc || '—';
   $('modalRules').textContent = g.rules || '—';
 
-  /* WhatsApp */
   const waBox = $('modalWhatsappBox');
   const waLink = $('modalWhatsapp');
   if (g.whatsapp && safeUrl(g.whatsapp)) {
@@ -599,7 +977,6 @@ function openGuildModal(id) {
     waBox.style.display = 'none';
   }
 
-  /* Status / Join / Leave */
   const statusBox = $('modalStatus');
   const joinBtn = $('joinBtn');
   const leaveBtn = $('leaveBtn');
@@ -636,14 +1013,13 @@ function openGuildModal(id) {
 
 $('modalClose').addEventListener('click', closeGuildModal);
 $('guildModal').addEventListener('click', e => { if (e.target === $('guildModal')) closeGuildModal(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeGuildModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeGuildModal(); closeMenu(); } });
 function closeGuildModal() {
   $('guildModal').classList.remove('is-open');
   document.body.classList.remove('modal-open');
   state.currentGuildId = null;
 }
 
-/* ===== JOIN / LEAVE ===== */
 $('joinBtn').addEventListener('click', async () => {
   if (!state.currentGuildId) return;
   if (!currentUser) {
